@@ -1,5 +1,5 @@
 **Indice**
 
-1.[periodico](https://www.elmundo.es)
+1.  Home
 
-1.variables
+2.- Lenguaje C
