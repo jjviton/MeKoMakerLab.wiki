@@ -10,18 +10,26 @@
 
 
 De lo conocido a lo desconocido ¿Cómo funciona un Ordenador?
-Similitud con el Arduino.
+Similitud con la placa Arduino.
 
 * Qué es la programación? Lenguajes
 
 * Concepto de Compilar y Upload
 
-* Programando a un compañero, insturcciones en hexadecimal y bus de datos humano
+* Programando a un compañero, instrucciones en hexadecimal y bus de datos humano
+
+## 2."Entorno de programación para arduino"
+
+* Instalamos el software
+
+* Probamos el blink
 
 
-## 2. "Placa I/O: sensores y actuadores"
+## 3. "Placa I/O: sensores y actuadores"
 
 * Aprendemos a soldar.
 
 * Soldamos la I/O
+
+* Empezando con Lenguaje C, "soldamos un sensor y lo programamos, partido a partido"
 
