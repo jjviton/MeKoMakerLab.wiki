@@ -14,15 +14,19 @@ Similitud con la placa Arduino.
 
 * Qué es la programación? Lenguajes
 
-* Concepto de Compilar y Upload
-
 * Programando a un compañero, instrucciones en hexadecimal y bus de datos humano
+
+
+
 
 ## 2."Entorno de programación para arduino"
 
 * Instalamos el software
 
+* Concepto de Compilar y Upload
+
 * Probamos el blink
+
 
 
 ## 3. "Placa I/O: sensores y actuadores"
