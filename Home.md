@@ -1,6 +1,6 @@
 # Contenidos:
 
-## 1. "Toma de contacto, CONCEPTOS BÁSICOS"
+## @). "Toma de contacto, CONCEPTOS BÁSICOS"
 
 * Tipos de robots, ver unos vídeos.
 
@@ -9,19 +9,27 @@
 * Partes de un robot?
 
 
-De lo conocido a lo desconocido ¿Cómo funciona un Ordenador?
-Similitud con la placa Arduino.
-
 * Qué es la programación? Lenguajes
 
 * Programando a un compañero, instrucciones en hexadecimal y bus de datos humano
 
 
 
+## @) Partes de un Ordenador y su función
 
-## 2."Entorno de programación para arduino"
+* CPU, RAM, HD, Tarjeta Video, Puertos, Fuente ...
+* Comparación con la placa de Arduino y un smartPhone
+* Funcionamiento
 
-* Instalamos el software
+
+
+## @) Conceptp de programación
+
+* Programa a un compañero (simular distintas parte HD, bus, CPU, Sensores, Actuadores)
+
+* Lenguajes de programación ( +- Idiomas)
+
+* Instalamos el software de Arduino
 
 * Concepto de Compilar y Upload
 
@@ -29,7 +37,7 @@ Similitud con la placa Arduino.
 
 
 
-## 3. "Placa I/O: sensores y actuadores"
+## @) "Placa I/O: sensores y actuadores"
 
 * Aprendemos a soldar.
 
