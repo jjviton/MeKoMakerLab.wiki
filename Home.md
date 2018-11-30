@@ -23,7 +23,7 @@
 
 
 
-## @) Conceptp de programación
+## @) Concepto de programación
 
 * Programa a un compañero (simular distintas parte HD, bus, CPU, Sensores, Actuadores)
 
@@ -44,4 +44,11 @@
 * Soldamos la I/O
 
 * Empezando con Lenguaje C, "soldamos un sensor y lo programamos, partido a partido"
+
+
+
+
+## @) "Practica de Navidad, Carrusel tira de LEDS"
+
+* A...
 
